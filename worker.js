@@ -13,7 +13,9 @@ async function initialize() {
   importScripts(PYODIDE_URL + 'pyodide.js');
   const pyodide = await loadPyodide({indexURL: PYODIDE_URL});
   const content = await Promise.all(FILES.map(async (path) => {
-    const response = await fetch(new URL(path, self.location.href));
+    const asset = new URL(path, self.location.href);
+    asset.search = self.location.search;
+    const response = await fetch(asset, {cache: 'no-cache'});
     if (!response.ok) throw new Error(`Unable to load ${path} (${response.status})`);
     return [path, await response.text()];
   }));
