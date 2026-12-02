@@ -5,7 +5,8 @@ const FILES = [
   'engine/player.py', 'engine/scoring.py', 'bots/__init__.py',
   'bots/policies.py', 'bots/strategic.py', 'bots/strategic_v1.py', 'data/cards.json',
   'data/wonders.json', 'experiments/run_102k_strategy/trained_weights.json', 'experiments/run_v2_formal/trained_weights.json',
-  'browser_session.py'
+  'bots/strategic_v3.py', 'bots/strategic_v3_opening.py',
+  'experiments/run_v3_opening_refined/trained_opening.json', 'browser_session.py'
 ];
 
 async function initialize() {

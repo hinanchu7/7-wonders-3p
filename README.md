@@ -1,8 +1,10 @@
 # 7 Wonders practice game: static deployment
 
-This directory is a self-contained snapshot of the existing game, its two
+This directory is a self-contained snapshot of the existing game, its three
 trained heuristic bots, card/wonder data and browser UI. The Python engine runs
 in the browser via Pyodide, so no Python server is needed after deployment.
+
+Select AI V3 and start a new game to play against the fitted opening policy with third-age search.
 
 ## GitHub Pages
 

@@ -5,22 +5,27 @@ import random
 from dataclasses import asdict
 from pathlib import Path
 from engine.game import Game
+from bots.strategic_v3_opening import OpeningBot
 from bots.strategic import StrategicBot
 from bots.strategic_v1 import StrategicBot as StrategicBotV1
 ROOT = Path(__file__).resolve().parent
-WEIGHTS_PATH = ROOT / 'experiments' / 'run_102k_strategy' / 'trained_weights.json'
+BOT_VERSIONS = {
+    'v1': (StrategicBotV1, 'run_102k_strategy/trained_weights.json'),
+    'v2': (StrategicBot, 'run_v2_formal/trained_weights.json'),
+    'v3': (OpeningBot, 'run_v3_opening_refined/trained_opening.json'),
+}
 
 class Session:
     def __init__(self, seed=None, bot_version='v1'):
-        if bot_version not in ('v1', 'v2'): raise ValueError('Unknown bot version')
+        if bot_version not in BOT_VERSIONS: raise ValueError('Unknown bot version')
         self.bot_version = bot_version
         self.game = Game(seed=seed)
-        weights_path = WEIGHTS_PATH if bot_version == 'v1' else ROOT / 'experiments' / 'run_v2_formal' / 'trained_weights.json'
+        bot_class, model_file = BOT_VERSIONS[bot_version]
+        weights_path = ROOT / 'experiments' / model_file
         if not weights_path.is_file():
             raise FileNotFoundError(f'Trained Bot weights not found: {weights_path}')
         self.weights = json.loads(weights_path.read_text(encoding='utf-8'))
         ai_rng = random.Random(seed)
-        bot_class = StrategicBotV1 if bot_version == 'v1' else StrategicBot
         self.bots = {seat: bot_class(ai_rng.getrandbits(64), self.weights, use_memory=True)
                      for seat in (1, 2)}
         self.catalogues = {seat: (copy.deepcopy(self.game.cards), copy.deepcopy(self.game.wonders))

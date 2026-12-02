@@ -193,7 +193,7 @@ class Game:
                 'hand': list(self.players[seat].hand), 'discard_count': len(self.discard),
                 'players': [{'seat': p.seat, 'wonder_id': p.wonder_id, 'side': p.side,
                              'coins': p.coins, 'buildings': list(p.buildings),
-                             'stages_built': p.stages_built, 'military_tokens': list(p.military_tokens)} for p in self.players]}
+                             'free_uses': sorted(p.free_uses), 'stages_built': p.stages_built, 'military_tokens': list(p.military_tokens)} for p in self.players]}
 
     def results(self):
         if self.phase != 'finished': raise ValueError('Game is not finished')

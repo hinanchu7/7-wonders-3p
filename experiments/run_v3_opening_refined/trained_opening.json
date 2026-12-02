@@ -1,0 +1,34 @@
+{
+  "ages": {
+    "1": {
+      "points": 1.348,
+      "resources": 15.203297,
+      "science": 0.610964,
+      "military": 3.36574,
+      "coins": 0.197857,
+      "chains": 0.204689,
+      "wonder": 0.307059,
+      "trade": 0.813361
+    },
+    "2": {
+      "points": 1.348,
+      "resources": 7.219102,
+      "science": 0.800546,
+      "military": 5.594195,
+      "coins": 0.609077,
+      "chains": 0.36943,
+      "wonder": 1.277724,
+      "trade": 0.788294
+    }
+  },
+  "endgame": {
+    "points": 1.348,
+    "resources": 5.1746,
+    "science": 1.37,
+    "military": 2.2313,
+    "coins": 0.3376,
+    "chains": 0.4391,
+    "wonder": 0.8319,
+    "trade": 0.5343
+  }
+}
