@@ -1,0 +1,1657 @@
+{
+  "schema_version": 1,
+  "game": "7 Wonders Second Edition",
+  "player_count": 3,
+  "guilds_drawn": 5,
+  "cards": [
+    {
+      "id": "age1_lumber_yard",
+      "name": "Lumber Yard",
+      "age": 1,
+      "color": "brown",
+      "minimum_players": 3,
+      "copies": 1,
+      "cost": {
+        "coins": 0,
+        "resources": {}
+      },
+      "effects": [
+        {
+          "type": "production",
+          "resources": {
+            "wood": 1
+          },
+          "tradable": true
+        }
+      ],
+      "chains_to": []
+    },
+    {
+      "id": "age1_stone_pit",
+      "name": "Stone Pit",
+      "age": 1,
+      "color": "brown",
+      "minimum_players": 3,
+      "copies": 1,
+      "cost": {
+        "coins": 0,
+        "resources": {}
+      },
+      "effects": [
+        {
+          "type": "production",
+          "resources": {
+            "stone": 1
+          },
+          "tradable": true
+        }
+      ],
+      "chains_to": []
+    },
+    {
+      "id": "age1_clay_pool",
+      "name": "Clay Pool",
+      "age": 1,
+      "color": "brown",
+      "minimum_players": 3,
+      "copies": 1,
+      "cost": {
+        "coins": 0,
+        "resources": {}
+      },
+      "effects": [
+        {
+          "type": "production",
+          "resources": {
+            "clay": 1
+          },
+          "tradable": true
+        }
+      ],
+      "chains_to": []
+    },
+    {
+      "id": "age1_ore_vein",
+      "name": "Ore Vein",
+      "age": 1,
+      "color": "brown",
+      "minimum_players": 3,
+      "copies": 1,
+      "cost": {
+        "coins": 0,
+        "resources": {}
+      },
+      "effects": [
+        {
+          "type": "production",
+          "resources": {
+            "ore": 1
+          },
+          "tradable": true
+        }
+      ],
+      "chains_to": []
+    },
+    {
+      "id": "age1_clay_pit",
+      "name": "Clay Pit",
+      "age": 1,
+      "color": "brown",
+      "minimum_players": 3,
+      "copies": 1,
+      "cost": {
+        "coins": 1,
+        "resources": {}
+      },
+      "effects": [
+        {
+          "type": "choice_production",
+          "choices": [
+            "ore",
+            "clay"
+          ],
+          "amount": 1,
+          "tradable": true
+        }
+      ],
+      "chains_to": []
+    },
+    {
+      "id": "age1_timber_yard",
+      "name": "Timber Yard",
+      "age": 1,
+      "color": "brown",
+      "minimum_players": 3,
+      "copies": 1,
+      "cost": {
+        "coins": 1,
+        "resources": {}
+      },
+      "effects": [
+        {
+          "type": "choice_production",
+          "choices": [
+            "wood",
+            "stone"
+          ],
+          "amount": 1,
+          "tradable": true
+        }
+      ],
+      "chains_to": []
+    },
+    {
+      "id": "age1_glassworks",
+      "name": "Glassworks",
+      "age": 1,
+      "color": "grey",
+      "minimum_players": 3,
+      "copies": 1,
+      "cost": {
+        "coins": 0,
+        "resources": {}
+      },
+      "effects": [
+        {
+          "type": "production",
+          "resources": {
+            "glass": 1
+          },
+          "tradable": true
+        }
+      ],
+      "chains_to": []
+    },
+    {
+      "id": "age1_press",
+      "name": "Press",
+      "age": 1,
+      "color": "grey",
+      "minimum_players": 3,
+      "copies": 1,
+      "cost": {
+        "coins": 0,
+        "resources": {}
+      },
+      "effects": [
+        {
+          "type": "production",
+          "resources": {
+            "papyrus": 1
+          },
+          "tradable": true
+        }
+      ],
+      "chains_to": []
+    },
+    {
+      "id": "age1_loom",
+      "name": "Loom",
+      "age": 1,
+      "color": "grey",
+      "minimum_players": 3,
+      "copies": 1,
+      "cost": {
+        "coins": 0,
+        "resources": {}
+      },
+      "effects": [
+        {
+          "type": "production",
+          "resources": {
+            "cloth": 1
+          },
+          "tradable": true
+        }
+      ],
+      "chains_to": []
+    },
+    {
+      "id": "age1_baths",
+      "name": "Baths",
+      "age": 1,
+      "color": "blue",
+      "minimum_players": 3,
+      "copies": 1,
+      "cost": {
+        "coins": 0,
+        "resources": {
+          "stone": 1
+        }
+      },
+      "effects": [
+        {
+          "type": "victory_points",
+          "amount": 3
+        }
+      ],
+      "chains_to": [
+        "age2_aqueduct"
+      ]
+    },
+    {
+      "id": "age1_altar",
+      "name": "Altar",
+      "age": 1,
+      "color": "blue",
+      "minimum_players": 3,
+      "copies": 1,
+      "cost": {
+        "coins": 0,
+        "resources": {}
+      },
+      "effects": [
+        {
+          "type": "victory_points",
+          "amount": 3
+        }
+      ],
+      "chains_to": [
+        "age3_pantheon"
+      ]
+    },
+    {
+      "id": "age1_theater",
+      "name": "Theater",
+      "age": 1,
+      "color": "blue",
+      "minimum_players": 3,
+      "copies": 1,
+      "cost": {
+        "coins": 0,
+        "resources": {}
+      },
+      "effects": [
+        {
+          "type": "victory_points",
+          "amount": 3
+        }
+      ],
+      "chains_to": [
+        "age3_gardens"
+      ]
+    },
+    {
+      "id": "age1_marketplace",
+      "name": "Marketplace",
+      "age": 1,
+      "color": "yellow",
+      "minimum_players": 3,
+      "copies": 1,
+      "cost": {
+        "coins": 0,
+        "resources": {}
+      },
+      "effects": [
+        {
+          "type": "trade_discount",
+          "resource_group": "rare",
+          "neighbor": "both",
+          "price_per_resource": 1
+        }
+      ],
+      "chains_to": [
+        "age2_caravansery"
+      ]
+    },
+    {
+      "id": "age1_west_trading_post",
+      "name": "West Trading Post",
+      "age": 1,
+      "color": "yellow",
+      "minimum_players": 3,
+      "copies": 1,
+      "cost": {
+        "coins": 0,
+        "resources": {}
+      },
+      "effects": [
+        {
+          "type": "trade_discount",
+          "resource_group": "common",
+          "neighbor": "left",
+          "price_per_resource": 1
+        }
+      ],
+      "chains_to": [
+        "age2_forum"
+      ]
+    },
+    {
+      "id": "age1_east_trading_post",
+      "name": "East Trading Post",
+      "age": 1,
+      "color": "yellow",
+      "minimum_players": 3,
+      "copies": 1,
+      "cost": {
+        "coins": 0,
+        "resources": {}
+      },
+      "effects": [
+        {
+          "type": "trade_discount",
+          "resource_group": "common",
+          "neighbor": "right",
+          "price_per_resource": 1
+        }
+      ],
+      "chains_to": [
+        "age2_forum"
+      ]
+    },
+    {
+      "id": "age1_stockade",
+      "name": "Stockade",
+      "age": 1,
+      "color": "red",
+      "minimum_players": 3,
+      "copies": 1,
+      "cost": {
+        "coins": 0,
+        "resources": {
+          "wood": 1
+        }
+      },
+      "effects": [
+        {
+          "type": "shields",
+          "amount": 1
+        }
+      ],
+      "chains_to": []
+    },
+    {
+      "id": "age1_barracks",
+      "name": "Barracks",
+      "age": 1,
+      "color": "red",
+      "minimum_players": 3,
+      "copies": 1,
+      "cost": {
+        "coins": 0,
+        "resources": {
+          "ore": 1
+        }
+      },
+      "effects": [
+        {
+          "type": "shields",
+          "amount": 1
+        }
+      ],
+      "chains_to": []
+    },
+    {
+      "id": "age1_guard_tower",
+      "name": "Guard Tower",
+      "age": 1,
+      "color": "red",
+      "minimum_players": 3,
+      "copies": 1,
+      "cost": {
+        "coins": 0,
+        "resources": {
+          "clay": 1
+        }
+      },
+      "effects": [
+        {
+          "type": "shields",
+          "amount": 1
+        }
+      ],
+      "chains_to": []
+    },
+    {
+      "id": "age1_apothecary",
+      "name": "Apothecary",
+      "age": 1,
+      "color": "green",
+      "minimum_players": 3,
+      "copies": 1,
+      "cost": {
+        "coins": 0,
+        "resources": {
+          "cloth": 1
+        }
+      },
+      "effects": [
+        {
+          "type": "science",
+          "symbol": "compass",
+          "amount": 1
+        }
+      ],
+      "chains_to": [
+        "age2_stables",
+        "age2_dispensary"
+      ]
+    },
+    {
+      "id": "age1_workshop",
+      "name": "Workshop",
+      "age": 1,
+      "color": "green",
+      "minimum_players": 3,
+      "copies": 1,
+      "cost": {
+        "coins": 0,
+        "resources": {
+          "glass": 1
+        }
+      },
+      "effects": [
+        {
+          "type": "science",
+          "symbol": "gear",
+          "amount": 1
+        }
+      ],
+      "chains_to": [
+        "age2_archery_range",
+        "age2_laboratory"
+      ]
+    },
+    {
+      "id": "age1_scriptorium",
+      "name": "Scriptorium",
+      "age": 1,
+      "color": "green",
+      "minimum_players": 3,
+      "copies": 1,
+      "cost": {
+        "coins": 0,
+        "resources": {
+          "papyrus": 1
+        }
+      },
+      "effects": [
+        {
+          "type": "science",
+          "symbol": "tablet",
+          "amount": 1
+        }
+      ],
+      "chains_to": [
+        "age2_courthouse",
+        "age2_library"
+      ]
+    },
+    {
+      "id": "age2_sawmill",
+      "name": "Sawmill",
+      "age": 2,
+      "color": "brown",
+      "minimum_players": 3,
+      "copies": 1,
+      "cost": {
+        "coins": 1,
+        "resources": {}
+      },
+      "effects": [
+        {
+          "type": "production",
+          "resources": {
+            "wood": 2
+          },
+          "tradable": true
+        }
+      ],
+      "chains_to": []
+    },
+    {
+      "id": "age2_quarry",
+      "name": "Quarry",
+      "age": 2,
+      "color": "brown",
+      "minimum_players": 3,
+      "copies": 1,
+      "cost": {
+        "coins": 1,
+        "resources": {}
+      },
+      "effects": [
+        {
+          "type": "production",
+          "resources": {
+            "stone": 2
+          },
+          "tradable": true
+        }
+      ],
+      "chains_to": []
+    },
+    {
+      "id": "age2_brickyard",
+      "name": "Brickyard",
+      "age": 2,
+      "color": "brown",
+      "minimum_players": 3,
+      "copies": 1,
+      "cost": {
+        "coins": 1,
+        "resources": {}
+      },
+      "effects": [
+        {
+          "type": "production",
+          "resources": {
+            "clay": 2
+          },
+          "tradable": true
+        }
+      ],
+      "chains_to": []
+    },
+    {
+      "id": "age2_foundry",
+      "name": "Foundry",
+      "age": 2,
+      "color": "brown",
+      "minimum_players": 3,
+      "copies": 1,
+      "cost": {
+        "coins": 1,
+        "resources": {}
+      },
+      "effects": [
+        {
+          "type": "production",
+          "resources": {
+            "ore": 2
+          },
+          "tradable": true
+        }
+      ],
+      "chains_to": []
+    },
+    {
+      "id": "age2_glassworks",
+      "name": "Glassworks",
+      "age": 2,
+      "color": "grey",
+      "minimum_players": 3,
+      "copies": 1,
+      "cost": {
+        "coins": 0,
+        "resources": {}
+      },
+      "effects": [
+        {
+          "type": "production",
+          "resources": {
+            "glass": 1
+          },
+          "tradable": true
+        }
+      ],
+      "chains_to": []
+    },
+    {
+      "id": "age2_press",
+      "name": "Press",
+      "age": 2,
+      "color": "grey",
+      "minimum_players": 3,
+      "copies": 1,
+      "cost": {
+        "coins": 0,
+        "resources": {}
+      },
+      "effects": [
+        {
+          "type": "production",
+          "resources": {
+            "papyrus": 1
+          },
+          "tradable": true
+        }
+      ],
+      "chains_to": []
+    },
+    {
+      "id": "age2_loom",
+      "name": "Loom",
+      "age": 2,
+      "color": "grey",
+      "minimum_players": 3,
+      "copies": 1,
+      "cost": {
+        "coins": 0,
+        "resources": {}
+      },
+      "effects": [
+        {
+          "type": "production",
+          "resources": {
+            "cloth": 1
+          },
+          "tradable": true
+        }
+      ],
+      "chains_to": []
+    },
+    {
+      "id": "age2_statue",
+      "name": "Statue",
+      "age": 2,
+      "color": "blue",
+      "minimum_players": 3,
+      "copies": 1,
+      "cost": {
+        "coins": 0,
+        "resources": {
+          "ore": 2,
+          "wood": 1
+        }
+      },
+      "effects": [
+        {
+          "type": "victory_points",
+          "amount": 4
+        }
+      ],
+      "chains_to": []
+    },
+    {
+      "id": "age2_aqueduct",
+      "name": "Aqueduct",
+      "age": 2,
+      "color": "blue",
+      "minimum_players": 3,
+      "copies": 1,
+      "cost": {
+        "coins": 0,
+        "resources": {
+          "stone": 3
+        }
+      },
+      "effects": [
+        {
+          "type": "victory_points",
+          "amount": 5
+        }
+      ],
+      "chains_to": []
+    },
+    {
+      "id": "age2_temple",
+      "name": "Temple",
+      "age": 2,
+      "color": "blue",
+      "minimum_players": 3,
+      "copies": 1,
+      "cost": {
+        "coins": 0,
+        "resources": {
+          "wood": 1,
+          "clay": 1,
+          "glass": 1
+        }
+      },
+      "effects": [
+        {
+          "type": "victory_points",
+          "amount": 4
+        }
+      ],
+      "chains_to": []
+    },
+    {
+      "id": "age2_courthouse",
+      "name": "Courthouse",
+      "age": 2,
+      "color": "blue",
+      "minimum_players": 3,
+      "copies": 1,
+      "cost": {
+        "coins": 0,
+        "resources": {
+          "clay": 2,
+          "cloth": 1
+        }
+      },
+      "effects": [
+        {
+          "type": "victory_points",
+          "amount": 4
+        }
+      ],
+      "chains_to": []
+    },
+    {
+      "id": "age2_caravansery",
+      "name": "Caravansery",
+      "age": 2,
+      "color": "yellow",
+      "minimum_players": 3,
+      "copies": 1,
+      "cost": {
+        "coins": 0,
+        "resources": {
+          "wood": 2
+        }
+      },
+      "effects": [
+        {
+          "type": "choice_production",
+          "choices": [
+            "wood",
+            "stone",
+            "ore",
+            "clay"
+          ],
+          "amount": 1,
+          "tradable": false
+        }
+      ],
+      "chains_to": [
+        "age3_lighthouse"
+      ]
+    },
+    {
+      "id": "age2_forum",
+      "name": "Forum",
+      "age": 2,
+      "color": "yellow",
+      "minimum_players": 3,
+      "copies": 1,
+      "cost": {
+        "coins": 0,
+        "resources": {
+          "clay": 2
+        }
+      },
+      "effects": [
+        {
+          "type": "choice_production",
+          "choices": [
+            "glass",
+            "papyrus",
+            "cloth"
+          ],
+          "amount": 1,
+          "tradable": false
+        }
+      ],
+      "chains_to": [
+        "age3_haven"
+      ]
+    },
+    {
+      "id": "age2_vineyard",
+      "name": "Vineyard",
+      "age": 2,
+      "color": "yellow",
+      "minimum_players": 3,
+      "copies": 1,
+      "cost": {
+        "coins": 0,
+        "resources": {}
+      },
+      "effects": [
+        {
+          "type": "coins_per_card",
+          "color": "brown",
+          "scope": "self_and_neighbors",
+          "amount_per_card": 1,
+          "timing": "on_construction"
+        }
+      ],
+      "chains_to": []
+    },
+    {
+      "id": "age2_stables",
+      "name": "Stables",
+      "age": 2,
+      "color": "red",
+      "minimum_players": 3,
+      "copies": 1,
+      "cost": {
+        "coins": 0,
+        "resources": {
+          "wood": 1,
+          "ore": 1,
+          "clay": 1
+        }
+      },
+      "effects": [
+        {
+          "type": "shields",
+          "amount": 2
+        }
+      ],
+      "chains_to": []
+    },
+    {
+      "id": "age2_archery_range",
+      "name": "Archery Range",
+      "age": 2,
+      "color": "red",
+      "minimum_players": 3,
+      "copies": 1,
+      "cost": {
+        "coins": 0,
+        "resources": {
+          "wood": 2,
+          "ore": 1
+        }
+      },
+      "effects": [
+        {
+          "type": "shields",
+          "amount": 2
+        }
+      ],
+      "chains_to": []
+    },
+    {
+      "id": "age2_walls",
+      "name": "Walls",
+      "age": 2,
+      "color": "red",
+      "minimum_players": 3,
+      "copies": 1,
+      "cost": {
+        "coins": 0,
+        "resources": {
+          "stone": 3
+        }
+      },
+      "effects": [
+        {
+          "type": "shields",
+          "amount": 2
+        }
+      ],
+      "chains_to": [
+        "age3_fortifications"
+      ]
+    },
+    {
+      "id": "age2_dispensary",
+      "name": "Dispensary",
+      "age": 2,
+      "color": "green",
+      "minimum_players": 3,
+      "copies": 1,
+      "cost": {
+        "coins": 0,
+        "resources": {
+          "ore": 2,
+          "glass": 1
+        }
+      },
+      "effects": [
+        {
+          "type": "science",
+          "symbol": "compass",
+          "amount": 1
+        }
+      ],
+      "chains_to": [
+        "age3_arena",
+        "age3_lodge"
+      ]
+    },
+    {
+      "id": "age2_laboratory",
+      "name": "Laboratory",
+      "age": 2,
+      "color": "green",
+      "minimum_players": 3,
+      "copies": 1,
+      "cost": {
+        "coins": 0,
+        "resources": {
+          "clay": 2,
+          "papyrus": 1
+        }
+      },
+      "effects": [
+        {
+          "type": "science",
+          "symbol": "gear",
+          "amount": 1
+        }
+      ],
+      "chains_to": [
+        "age3_siege_workshop",
+        "age3_observatory"
+      ]
+    },
+    {
+      "id": "age2_library",
+      "name": "Library",
+      "age": 2,
+      "color": "green",
+      "minimum_players": 3,
+      "copies": 1,
+      "cost": {
+        "coins": 0,
+        "resources": {
+          "stone": 2,
+          "cloth": 1
+        }
+      },
+      "effects": [
+        {
+          "type": "science",
+          "symbol": "tablet",
+          "amount": 1
+        }
+      ],
+      "chains_to": [
+        "age3_senate",
+        "age3_university"
+      ]
+    },
+    {
+      "id": "age2_school",
+      "name": "School",
+      "age": 2,
+      "color": "green",
+      "minimum_players": 3,
+      "copies": 1,
+      "cost": {
+        "coins": 0,
+        "resources": {
+          "wood": 1,
+          "papyrus": 1
+        }
+      },
+      "effects": [
+        {
+          "type": "science",
+          "symbol": "tablet",
+          "amount": 1
+        }
+      ],
+      "chains_to": [
+        "age3_academy",
+        "age3_study"
+      ]
+    },
+    {
+      "id": "age3_pantheon",
+      "name": "Pantheon",
+      "age": 3,
+      "color": "blue",
+      "minimum_players": 3,
+      "copies": 1,
+      "cost": {
+        "coins": 0,
+        "resources": {
+          "clay": 2,
+          "ore": 1,
+          "glass": 1,
+          "papyrus": 1,
+          "cloth": 1
+        }
+      },
+      "effects": [
+        {
+          "type": "victory_points",
+          "amount": 7
+        }
+      ],
+      "chains_to": []
+    },
+    {
+      "id": "age3_gardens",
+      "name": "Gardens",
+      "age": 3,
+      "color": "blue",
+      "minimum_players": 3,
+      "copies": 1,
+      "cost": {
+        "coins": 0,
+        "resources": {
+          "clay": 2,
+          "wood": 1
+        }
+      },
+      "effects": [
+        {
+          "type": "victory_points",
+          "amount": 5
+        }
+      ],
+      "chains_to": []
+    },
+    {
+      "id": "age3_town_hall",
+      "name": "Town Hall",
+      "age": 3,
+      "color": "blue",
+      "minimum_players": 3,
+      "copies": 1,
+      "cost": {
+        "coins": 0,
+        "resources": {
+          "stone": 2,
+          "ore": 1,
+          "glass": 1
+        }
+      },
+      "effects": [
+        {
+          "type": "victory_points",
+          "amount": 6
+        }
+      ],
+      "chains_to": []
+    },
+    {
+      "id": "age3_palace",
+      "name": "Palace",
+      "age": 3,
+      "color": "blue",
+      "minimum_players": 3,
+      "copies": 1,
+      "cost": {
+        "coins": 0,
+        "resources": {
+          "wood": 1,
+          "stone": 1,
+          "ore": 1,
+          "clay": 1,
+          "glass": 1,
+          "papyrus": 1,
+          "cloth": 1
+        }
+      },
+      "effects": [
+        {
+          "type": "victory_points",
+          "amount": 8
+        }
+      ],
+      "chains_to": []
+    },
+    {
+      "id": "age3_senate",
+      "name": "Senate",
+      "age": 3,
+      "color": "blue",
+      "minimum_players": 3,
+      "copies": 1,
+      "cost": {
+        "coins": 0,
+        "resources": {
+          "wood": 2,
+          "stone": 1,
+          "ore": 1
+        }
+      },
+      "effects": [
+        {
+          "type": "victory_points",
+          "amount": 6
+        }
+      ],
+      "chains_to": []
+    },
+    {
+      "id": "age3_lighthouse",
+      "name": "Lighthouse",
+      "age": 3,
+      "color": "yellow",
+      "minimum_players": 3,
+      "copies": 1,
+      "cost": {
+        "coins": 0,
+        "resources": {
+          "stone": 1,
+          "glass": 1
+        }
+      },
+      "effects": [
+        {
+          "type": "coins_per_card",
+          "color": "yellow",
+          "scope": "self",
+          "amount_per_card": 1,
+          "timing": "on_construction"
+        },
+        {
+          "type": "points_per_card",
+          "colors": [
+            "yellow"
+          ],
+          "scope": "self",
+          "amount_per_card": 1,
+          "timing": "end_game"
+        }
+      ],
+      "chains_to": []
+    },
+    {
+      "id": "age3_haven",
+      "name": "Haven",
+      "age": 3,
+      "color": "yellow",
+      "minimum_players": 3,
+      "copies": 1,
+      "cost": {
+        "coins": 0,
+        "resources": {
+          "wood": 1,
+          "ore": 1,
+          "cloth": 1
+        }
+      },
+      "effects": [
+        {
+          "type": "coins_per_card",
+          "color": "brown",
+          "scope": "self",
+          "amount_per_card": 1,
+          "timing": "on_construction"
+        },
+        {
+          "type": "points_per_card",
+          "colors": [
+            "brown"
+          ],
+          "scope": "self",
+          "amount_per_card": 1,
+          "timing": "end_game"
+        }
+      ],
+      "chains_to": []
+    },
+    {
+      "id": "age3_arena",
+      "name": "Arena",
+      "age": 3,
+      "color": "yellow",
+      "minimum_players": 3,
+      "copies": 1,
+      "cost": {
+        "coins": 0,
+        "resources": {
+          "stone": 2,
+          "ore": 1
+        }
+      },
+      "effects": [
+        {
+          "type": "coins_per_wonder_stage",
+          "scope": "self",
+          "amount_per_stage": 3,
+          "timing": "on_construction"
+        },
+        {
+          "type": "points_per_wonder_stage",
+          "scope": "self",
+          "amount_per_stage": 1,
+          "timing": "end_game"
+        }
+      ],
+      "chains_to": []
+    },
+    {
+      "id": "age3_fortifications",
+      "name": "Fortifications",
+      "age": 3,
+      "color": "red",
+      "minimum_players": 3,
+      "copies": 1,
+      "cost": {
+        "coins": 0,
+        "resources": {
+          "ore": 3,
+          "clay": 1
+        }
+      },
+      "effects": [
+        {
+          "type": "shields",
+          "amount": 3
+        }
+      ],
+      "chains_to": []
+    },
+    {
+      "id": "age3_arsenal",
+      "name": "Arsenal",
+      "age": 3,
+      "color": "red",
+      "minimum_players": 3,
+      "copies": 1,
+      "cost": {
+        "coins": 0,
+        "resources": {
+          "wood": 2,
+          "ore": 1,
+          "cloth": 1
+        }
+      },
+      "effects": [
+        {
+          "type": "shields",
+          "amount": 3
+        }
+      ],
+      "chains_to": []
+    },
+    {
+      "id": "age3_siege_workshop",
+      "name": "Siege Workshop",
+      "age": 3,
+      "color": "red",
+      "minimum_players": 3,
+      "copies": 1,
+      "cost": {
+        "coins": 0,
+        "resources": {
+          "clay": 3,
+          "wood": 1
+        }
+      },
+      "effects": [
+        {
+          "type": "shields",
+          "amount": 3
+        }
+      ],
+      "chains_to": []
+    },
+    {
+      "id": "age3_lodge",
+      "name": "Lodge",
+      "age": 3,
+      "color": "green",
+      "minimum_players": 3,
+      "copies": 1,
+      "cost": {
+        "coins": 0,
+        "resources": {
+          "clay": 2,
+          "papyrus": 1,
+          "cloth": 1
+        }
+      },
+      "effects": [
+        {
+          "type": "science",
+          "symbol": "compass",
+          "amount": 1
+        }
+      ],
+      "chains_to": []
+    },
+    {
+      "id": "age3_academy",
+      "name": "Academy",
+      "age": 3,
+      "color": "green",
+      "minimum_players": 3,
+      "copies": 1,
+      "cost": {
+        "coins": 0,
+        "resources": {
+          "stone": 3,
+          "glass": 1
+        }
+      },
+      "effects": [
+        {
+          "type": "science",
+          "symbol": "compass",
+          "amount": 1
+        }
+      ],
+      "chains_to": []
+    },
+    {
+      "id": "age3_observatory",
+      "name": "Observatory",
+      "age": 3,
+      "color": "green",
+      "minimum_players": 3,
+      "copies": 1,
+      "cost": {
+        "coins": 0,
+        "resources": {
+          "ore": 2,
+          "glass": 1,
+          "cloth": 1
+        }
+      },
+      "effects": [
+        {
+          "type": "science",
+          "symbol": "gear",
+          "amount": 1
+        }
+      ],
+      "chains_to": []
+    },
+    {
+      "id": "age3_study",
+      "name": "Study",
+      "age": 3,
+      "color": "green",
+      "minimum_players": 3,
+      "copies": 1,
+      "cost": {
+        "coins": 0,
+        "resources": {
+          "wood": 1,
+          "papyrus": 1,
+          "cloth": 1
+        }
+      },
+      "effects": [
+        {
+          "type": "science",
+          "symbol": "gear",
+          "amount": 1
+        }
+      ],
+      "chains_to": []
+    },
+    {
+      "id": "age3_university",
+      "name": "University",
+      "age": 3,
+      "color": "green",
+      "minimum_players": 3,
+      "copies": 1,
+      "cost": {
+        "coins": 0,
+        "resources": {
+          "wood": 2,
+          "glass": 1,
+          "papyrus": 1
+        }
+      },
+      "effects": [
+        {
+          "type": "science",
+          "symbol": "tablet",
+          "amount": 1
+        }
+      ],
+      "chains_to": []
+    },
+    {
+      "id": "age3_workers_guild",
+      "name": "Workers Guild",
+      "age": 3,
+      "color": "purple",
+      "minimum_players": 3,
+      "copies": 1,
+      "cost": {
+        "coins": 0,
+        "resources": {
+          "ore": 2,
+          "wood": 1,
+          "stone": 1,
+          "clay": 1
+        }
+      },
+      "effects": [
+        {
+          "type": "points_per_card",
+          "colors": [
+            "brown"
+          ],
+          "scope": "neighbors",
+          "amount_per_card": 1,
+          "timing": "end_game"
+        }
+      ],
+      "chains_to": []
+    },
+    {
+      "id": "age3_craftsmens_guild",
+      "name": "Craftsmens Guild",
+      "age": 3,
+      "color": "purple",
+      "minimum_players": 3,
+      "copies": 1,
+      "cost": {
+        "coins": 0,
+        "resources": {
+          "stone": 2,
+          "ore": 2
+        }
+      },
+      "effects": [
+        {
+          "type": "points_per_card",
+          "colors": [
+            "grey"
+          ],
+          "scope": "neighbors",
+          "amount_per_card": 2,
+          "timing": "end_game"
+        }
+      ],
+      "chains_to": []
+    },
+    {
+      "id": "age3_magistrates_guild",
+      "name": "Magistrates Guild",
+      "age": 3,
+      "color": "purple",
+      "minimum_players": 3,
+      "copies": 1,
+      "cost": {
+        "coins": 0,
+        "resources": {
+          "wood": 3,
+          "stone": 1,
+          "cloth": 1
+        }
+      },
+      "effects": [
+        {
+          "type": "points_per_card",
+          "colors": [
+            "blue"
+          ],
+          "scope": "neighbors",
+          "amount_per_card": 1,
+          "timing": "end_game"
+        }
+      ],
+      "chains_to": []
+    },
+    {
+      "id": "age3_traders_guild",
+      "name": "Traders Guild",
+      "age": 3,
+      "color": "purple",
+      "minimum_players": 3,
+      "copies": 1,
+      "cost": {
+        "coins": 0,
+        "resources": {
+          "glass": 1,
+          "papyrus": 1,
+          "cloth": 1
+        }
+      },
+      "effects": [
+        {
+          "type": "points_per_card",
+          "colors": [
+            "yellow"
+          ],
+          "scope": "neighbors",
+          "amount_per_card": 1,
+          "timing": "end_game"
+        }
+      ],
+      "chains_to": []
+    },
+    {
+      "id": "age3_spies_guild",
+      "name": "Spies Guild",
+      "age": 3,
+      "color": "purple",
+      "minimum_players": 3,
+      "copies": 1,
+      "cost": {
+        "coins": 0,
+        "resources": {
+          "clay": 2,
+          "glass": 1
+        }
+      },
+      "effects": [
+        {
+          "type": "points_per_card",
+          "colors": [
+            "red"
+          ],
+          "scope": "neighbors",
+          "amount_per_card": 1,
+          "timing": "end_game"
+        }
+      ],
+      "chains_to": []
+    },
+    {
+      "id": "age3_philosophers_guild",
+      "name": "Philosophers Guild",
+      "age": 3,
+      "color": "purple",
+      "minimum_players": 3,
+      "copies": 1,
+      "cost": {
+        "coins": 0,
+        "resources": {
+          "clay": 3,
+          "papyrus": 1,
+          "cloth": 1
+        }
+      },
+      "effects": [
+        {
+          "type": "points_per_card",
+          "colors": [
+            "green"
+          ],
+          "scope": "neighbors",
+          "amount_per_card": 1,
+          "timing": "end_game"
+        }
+      ],
+      "chains_to": []
+    },
+    {
+      "id": "age3_builders_guild",
+      "name": "Builders Guild",
+      "age": 3,
+      "color": "purple",
+      "minimum_players": 3,
+      "copies": 1,
+      "cost": {
+        "coins": 0,
+        "resources": {
+          "stone": 3,
+          "clay": 2,
+          "glass": 1
+        }
+      },
+      "effects": [
+        {
+          "type": "points_per_wonder_stage",
+          "scope": "self_and_neighbors",
+          "amount_per_stage": 1,
+          "timing": "end_game"
+        }
+      ],
+      "chains_to": []
+    },
+    {
+      "id": "age3_decorators_guild",
+      "name": "Decorators Guild",
+      "age": 3,
+      "color": "purple",
+      "minimum_players": 3,
+      "copies": 1,
+      "cost": {
+        "coins": 0,
+        "resources": {
+          "ore": 2,
+          "stone": 1,
+          "cloth": 1
+        }
+      },
+      "effects": [
+        {
+          "type": "points_if_wonder_complete",
+          "amount": 7,
+          "timing": "end_game"
+        }
+      ],
+      "chains_to": []
+    },
+    {
+      "id": "age3_scientists_guild",
+      "name": "Scientists Guild",
+      "age": 3,
+      "color": "purple",
+      "minimum_players": 3,
+      "copies": 1,
+      "cost": {
+        "coins": 0,
+        "resources": {
+          "wood": 2,
+          "ore": 2,
+          "papyrus": 1
+        }
+      },
+      "effects": [
+        {
+          "type": "science_choice",
+          "choices": [
+            "compass",
+            "gear",
+            "tablet"
+          ],
+          "amount": 1,
+          "timing": "end_game"
+        }
+      ],
+      "chains_to": []
+    },
+    {
+      "id": "age3_shipowners_guild",
+      "name": "Shipowners Guild",
+      "age": 3,
+      "color": "purple",
+      "minimum_players": 3,
+      "copies": 1,
+      "cost": {
+        "coins": 0,
+        "resources": {
+          "wood": 3,
+          "glass": 1,
+          "papyrus": 1
+        }
+      },
+      "effects": [
+        {
+          "type": "points_per_card",
+          "colors": [
+            "brown",
+            "grey",
+            "purple"
+          ],
+          "scope": "self",
+          "amount_per_card": 1,
+          "timing": "end_game"
+        }
+      ],
+      "chains_to": []
+    }
+  ]
+}

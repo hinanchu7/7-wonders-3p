@@ -1,0 +1,822 @@
+{
+  "schema_version": 1,
+  "game": "7 Wonders Second Edition",
+  "wonders": [
+    {
+      "id": "giza",
+      "name": "Giza",
+      "starting_resource": "stone",
+      "sides": {
+        "A": {
+          "stages": [
+            {
+              "stage": 1,
+              "cost": {
+                "coins": 0,
+                "resources": {
+                  "wood": 2
+                }
+              },
+              "effects": [
+                {
+                  "type": "victory_points",
+                  "amount": 3
+                }
+              ]
+            },
+            {
+              "stage": 2,
+              "cost": {
+                "coins": 0,
+                "resources": {
+                  "clay": 2,
+                  "cloth": 1
+                }
+              },
+              "effects": [
+                {
+                  "type": "victory_points",
+                  "amount": 5
+                }
+              ]
+            },
+            {
+              "stage": 3,
+              "cost": {
+                "coins": 0,
+                "resources": {
+                  "stone": 4
+                }
+              },
+              "effects": [
+                {
+                  "type": "victory_points",
+                  "amount": 7
+                }
+              ]
+            }
+          ]
+        },
+        "B": {
+          "stages": [
+            {
+              "stage": 1,
+              "cost": {
+                "coins": 0,
+                "resources": {
+                  "wood": 2
+                }
+              },
+              "effects": [
+                {
+                  "type": "victory_points",
+                  "amount": 3
+                }
+              ]
+            },
+            {
+              "stage": 2,
+              "cost": {
+                "coins": 0,
+                "resources": {
+                  "stone": 3
+                }
+              },
+              "effects": [
+                {
+                  "type": "victory_points",
+                  "amount": 5
+                }
+              ]
+            },
+            {
+              "stage": 3,
+              "cost": {
+                "coins": 0,
+                "resources": {
+                  "clay": 3
+                }
+              },
+              "effects": [
+                {
+                  "type": "victory_points",
+                  "amount": 5
+                }
+              ]
+            },
+            {
+              "stage": 4,
+              "cost": {
+                "coins": 0,
+                "resources": {
+                  "stone": 4,
+                  "papyrus": 1
+                }
+              },
+              "effects": [
+                {
+                  "type": "victory_points",
+                  "amount": 7
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "alexandria",
+      "name": "Alexandria",
+      "starting_resource": "glass",
+      "sides": {
+        "A": {
+          "stages": [
+            {
+              "stage": 1,
+              "cost": {
+                "coins": 0,
+                "resources": {
+                  "stone": 2
+                }
+              },
+              "effects": [
+                {
+                  "type": "victory_points",
+                  "amount": 3
+                }
+              ]
+            },
+            {
+              "stage": 2,
+              "cost": {
+                "coins": 0,
+                "resources": {
+                  "ore": 2
+                }
+              },
+              "effects": [
+                {
+                  "type": "choice_production",
+                  "amount": 1,
+                  "choices": [
+                    "wood",
+                    "stone",
+                    "ore",
+                    "clay"
+                  ],
+                  "tradable": false
+                }
+              ]
+            },
+            {
+              "stage": 3,
+              "cost": {
+                "coins": 0,
+                "resources": {
+                  "papyrus": 1,
+                  "cloth": 1
+                }
+              },
+              "effects": [
+                {
+                  "type": "victory_points",
+                  "amount": 7
+                }
+              ]
+            }
+          ]
+        },
+        "B": {
+          "stages": [
+            {
+              "stage": 1,
+              "cost": {
+                "coins": 0,
+                "resources": {
+                  "clay": 2
+                }
+              },
+              "effects": [
+                {
+                  "type": "choice_production",
+                  "amount": 1,
+                  "choices": [
+                    "wood",
+                    "stone",
+                    "ore",
+                    "clay"
+                  ],
+                  "tradable": false
+                }
+              ]
+            },
+            {
+              "stage": 2,
+              "cost": {
+                "coins": 0,
+                "resources": {
+                  "ore": 3
+                }
+              },
+              "effects": [
+                {
+                  "type": "choice_production",
+                  "amount": 1,
+                  "choices": [
+                    "glass",
+                    "papyrus",
+                    "cloth"
+                  ],
+                  "tradable": false
+                }
+              ]
+            },
+            {
+              "stage": 3,
+              "cost": {
+                "coins": 0,
+                "resources": {
+                  "wood": 4
+                }
+              },
+              "effects": [
+                {
+                  "type": "victory_points",
+                  "amount": 7
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "babylon",
+      "name": "Babylon",
+      "starting_resource": "wood",
+      "sides": {
+        "A": {
+          "stages": [
+            {
+              "stage": 1,
+              "cost": {
+                "coins": 0,
+                "resources": {
+                  "clay": 2
+                }
+              },
+              "effects": [
+                {
+                  "type": "victory_points",
+                  "amount": 3
+                }
+              ]
+            },
+            {
+              "stage": 2,
+              "cost": {
+                "coins": 0,
+                "resources": {
+                  "ore": 2,
+                  "cloth": 1
+                }
+              },
+              "effects": [
+                {
+                  "type": "science_choice",
+                  "choices": [
+                    "compass",
+                    "gear",
+                    "tablet"
+                  ],
+                  "amount": 1,
+                  "timing": "end_game"
+                }
+              ]
+            },
+            {
+              "stage": 3,
+              "cost": {
+                "coins": 0,
+                "resources": {
+                  "wood": 4
+                }
+              },
+              "effects": [
+                {
+                  "type": "victory_points",
+                  "amount": 7
+                }
+              ]
+            }
+          ]
+        },
+        "B": {
+          "stages": [
+            {
+              "stage": 1,
+              "cost": {
+                "coins": 0,
+                "resources": {
+                  "stone": 2
+                }
+              },
+              "effects": [
+                {
+                  "type": "play_last_card",
+                  "timing": "after_normal_last_turn"
+                }
+              ]
+            },
+            {
+              "stage": 2,
+              "cost": {
+                "coins": 0,
+                "resources": {
+                  "clay": 3,
+                  "glass": 1
+                }
+              },
+              "effects": [
+                {
+                  "type": "science_choice",
+                  "choices": [
+                    "compass",
+                    "gear",
+                    "tablet"
+                  ],
+                  "amount": 1,
+                  "timing": "end_game"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "halikarnassos",
+      "name": "Halikarnassos",
+      "starting_resource": "cloth",
+      "sides": {
+        "A": {
+          "stages": [
+            {
+              "stage": 1,
+              "cost": {
+                "coins": 0,
+                "resources": {
+                  "ore": 2
+                }
+              },
+              "effects": [
+                {
+                  "type": "victory_points",
+                  "amount": 3
+                }
+              ]
+            },
+            {
+              "stage": 2,
+              "cost": {
+                "coins": 0,
+                "resources": {
+                  "glass": 1,
+                  "papyrus": 1
+                }
+              },
+              "effects": [
+                {
+                  "type": "construct_from_discard_free",
+                  "timing": "end_of_turn"
+                }
+              ]
+            },
+            {
+              "stage": 3,
+              "cost": {
+                "coins": 0,
+                "resources": {
+                  "stone": 3
+                }
+              },
+              "effects": [
+                {
+                  "type": "victory_points",
+                  "amount": 7
+                }
+              ]
+            }
+          ]
+        },
+        "B": {
+          "stages": [
+            {
+              "stage": 1,
+              "cost": {
+                "coins": 0,
+                "resources": {
+                  "clay": 2
+                }
+              },
+              "effects": [
+                {
+                  "type": "victory_points",
+                  "amount": 2
+                },
+                {
+                  "type": "construct_from_discard_free",
+                  "timing": "end_of_turn"
+                }
+              ]
+            },
+            {
+              "stage": 2,
+              "cost": {
+                "coins": 0,
+                "resources": {
+                  "glass": 1,
+                  "papyrus": 1
+                }
+              },
+              "effects": [
+                {
+                  "type": "victory_points",
+                  "amount": 1
+                },
+                {
+                  "type": "construct_from_discard_free",
+                  "timing": "end_of_turn"
+                }
+              ]
+            },
+            {
+              "stage": 3,
+              "cost": {
+                "coins": 0,
+                "resources": {
+                  "wood": 3
+                }
+              },
+              "effects": [
+                {
+                  "type": "construct_from_discard_free",
+                  "timing": "end_of_turn"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ephesos",
+      "name": "Ephesos",
+      "starting_resource": "papyrus",
+      "sides": {
+        "A": {
+          "stages": [
+            {
+              "stage": 1,
+              "cost": {
+                "coins": 0,
+                "resources": {
+                  "clay": 2
+                }
+              },
+              "effects": [
+                {
+                  "type": "victory_points",
+                  "amount": 3
+                }
+              ]
+            },
+            {
+              "stage": 2,
+              "cost": {
+                "coins": 0,
+                "resources": {
+                  "wood": 2
+                }
+              },
+              "effects": [
+                {
+                  "type": "coins",
+                  "amount": 9,
+                  "timing": "on_construction"
+                }
+              ]
+            },
+            {
+              "stage": 3,
+              "cost": {
+                "coins": 0,
+                "resources": {
+                  "ore": 2,
+                  "glass": 1
+                }
+              },
+              "effects": [
+                {
+                  "type": "victory_points",
+                  "amount": 7
+                }
+              ]
+            }
+          ]
+        },
+        "B": {
+          "stages": [
+            {
+              "stage": 1,
+              "cost": {
+                "coins": 0,
+                "resources": {
+                  "stone": 2
+                }
+              },
+              "effects": [
+                {
+                  "type": "victory_points",
+                  "amount": 2
+                },
+                {
+                  "type": "coins",
+                  "amount": 4,
+                  "timing": "on_construction"
+                }
+              ]
+            },
+            {
+              "stage": 2,
+              "cost": {
+                "coins": 0,
+                "resources": {
+                  "wood": 2
+                }
+              },
+              "effects": [
+                {
+                  "type": "victory_points",
+                  "amount": 3
+                },
+                {
+                  "type": "coins",
+                  "amount": 4,
+                  "timing": "on_construction"
+                }
+              ]
+            },
+            {
+              "stage": 3,
+              "cost": {
+                "coins": 0,
+                "resources": {
+                  "ore": 2,
+                  "cloth": 1
+                }
+              },
+              "effects": [
+                {
+                  "type": "victory_points",
+                  "amount": 5
+                },
+                {
+                  "type": "coins",
+                  "amount": 4,
+                  "timing": "on_construction"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "rhodos",
+      "name": "Rhodos",
+      "starting_resource": "ore",
+      "sides": {
+        "A": {
+          "stages": [
+            {
+              "stage": 1,
+              "cost": {
+                "coins": 0,
+                "resources": {
+                  "wood": 2
+                }
+              },
+              "effects": [
+                {
+                  "type": "victory_points",
+                  "amount": 3
+                }
+              ]
+            },
+            {
+              "stage": 2,
+              "cost": {
+                "coins": 0,
+                "resources": {
+                  "clay": 3
+                }
+              },
+              "effects": [
+                {
+                  "type": "shields",
+                  "amount": 2
+                }
+              ]
+            },
+            {
+              "stage": 3,
+              "cost": {
+                "coins": 0,
+                "resources": {
+                  "ore": 4
+                }
+              },
+              "effects": [
+                {
+                  "type": "victory_points",
+                  "amount": 7
+                }
+              ]
+            }
+          ]
+        },
+        "B": {
+          "stages": [
+            {
+              "stage": 1,
+              "cost": {
+                "coins": 0,
+                "resources": {
+                  "stone": 3
+                }
+              },
+              "effects": [
+                {
+                  "type": "victory_points",
+                  "amount": 3
+                },
+                {
+                  "type": "coins",
+                  "amount": 3,
+                  "timing": "on_construction"
+                },
+                {
+                  "type": "shields",
+                  "amount": 1
+                }
+              ]
+            },
+            {
+              "stage": 2,
+              "cost": {
+                "coins": 0,
+                "resources": {
+                  "ore": 4
+                }
+              },
+              "effects": [
+                {
+                  "type": "victory_points",
+                  "amount": 4
+                },
+                {
+                  "type": "coins",
+                  "amount": 4,
+                  "timing": "on_construction"
+                },
+                {
+                  "type": "shields",
+                  "amount": 1
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "olympia",
+      "name": "Olympia",
+      "starting_resource": "clay",
+      "sides": {
+        "A": {
+          "stages": [
+            {
+              "stage": 1,
+              "cost": {
+                "coins": 0,
+                "resources": {
+                  "wood": 2
+                }
+              },
+              "effects": [
+                {
+                  "type": "victory_points",
+                  "amount": 3
+                }
+              ]
+            },
+            {
+              "stage": 2,
+              "cost": {
+                "coins": 0,
+                "resources": {
+                  "wood": 2
+                }
+              },
+              "effects": [
+                {
+                  "type": "free_construction",
+                  "scope": "first_card_per_color",
+                  "applies_after_activation": true
+                }
+              ]
+            },
+            {
+              "stage": 3,
+              "cost": {
+                "coins": 0,
+                "resources": {
+                  "clay": 3
+                }
+              },
+              "effects": [
+                {
+                  "type": "victory_points",
+                  "amount": 7
+                }
+              ]
+            }
+          ]
+        },
+        "B": {
+          "stages": [
+            {
+              "stage": 1,
+              "cost": {
+                "coins": 0,
+                "resources": {
+                  "ore": 2
+                }
+              },
+              "effects": [
+                {
+                  "type": "victory_points",
+                  "amount": 2
+                },
+                {
+                  "type": "free_construction",
+                  "scope": "first_card_per_age",
+                  "applies_after_activation": true
+                }
+              ]
+            },
+            {
+              "stage": 2,
+              "cost": {
+                "coins": 0,
+                "resources": {
+                  "clay": 3
+                }
+              },
+              "effects": [
+                {
+                  "type": "victory_points",
+                  "amount": 3
+                },
+                {
+                  "type": "free_construction",
+                  "scope": "last_card_per_age",
+                  "applies_after_activation": true
+                }
+              ]
+            },
+            {
+              "stage": 3,
+              "cost": {
+                "coins": 0,
+                "resources": {
+                  "glass": 1,
+                  "papyrus": 1,
+                  "cloth": 1
+                }
+              },
+              "effects": [
+                {
+                  "type": "victory_points",
+                  "amount": 5
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
