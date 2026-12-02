@@ -3,8 +3,8 @@ const PYODIDE_URL = 'https://cdn.jsdelivr.net/pyodide/v0.27.7/full/';
 const FILES = [
   'engine/__init__.py', 'engine/game.py', 'engine/actions.py',
   'engine/player.py', 'engine/scoring.py', 'bots/__init__.py',
-  'bots/policies.py', 'bots/strategic.py', 'data/cards.json',
-  'data/wonders.json', 'experiments/run_102k_strategy/trained_weights.json',
+  'bots/policies.py', 'bots/strategic.py', 'bots/strategic_v1.py', 'data/cards.json',
+  'data/wonders.json', 'experiments/run_102k_strategy/trained_weights.json', 'experiments/run_v2_formal/trained_weights.json',
   'browser_session.py'
 ];
 

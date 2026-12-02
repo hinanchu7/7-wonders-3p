@@ -75,11 +75,23 @@ class StrategicBot(MemoryBot):
         self.remember(obs)
         inferred = self.infer_passed_hands(obs) if self.use_memory else []
         context = self.context(obs, cards, wonders)
-        values = [self.value(obs, a, cards, wonders) + self.strategy_value(obs, a, cards, wonders, context)
-                  + (self.memory_value(obs, a, cards, inferred) if self.use_memory else 0)
-                  for a in actions]
+        values = []
+        details = []
+        for a in actions:
+            base = self.value(obs, a, cards, wonders)
+            strategy = self.strategy_value(obs, a, cards, wonders, context)
+            memory = self.memory_value(obs, a, cards, inferred) if self.use_memory else 0
+            values.append(base + strategy + memory)
+            details.append({'card': a.card_id, 'kind': a.kind,
+                            'payment': {'bank': a.payment.bank, 'left': a.payment.left, 'right': a.payment.right, 'method': a.payment.method},
+                            'base': base, 'strategy': strategy, 'memory': memory,
+                            'total': values[-1]})
         best = max(values)
         action = self.rng.choice([a for a, v in zip(actions, values) if abs(v-best)<1e-9])
+        self.last_decision = {'age': obs['age'], 'turn': obs['turn'], 'phase': obs['phase'],
+                              'hand': list(obs['hand']), 'options': details,
+                              'chosen': {'card': action.card_id, 'kind': action.kind,
+                                         'payment': {'bank': action.payment.bank, 'left': action.payment.left, 'right': action.payment.right, 'method': action.payment.method}}}
         self.memory[-1]['chosen'] = action.card_id
         return action
 
@@ -128,6 +140,11 @@ class StrategicBot(MemoryBot):
                         best=max(best,base+scarcity+need)
                     estimates.append(best)
                 value += self.weights['resources']*(4-obs['age'])/3*sum(estimates)-old
+                # Flexibility can satisfy different future costs, even though
+                # the source still produces only one resource per turn.
+                if typ == 'choice_production' and obs['age'] < 3:
+                    missing = sum(not any(r in source for source in ctx['own']) for r in e['choices'])
+                    value += self.weights['resources'] * 0.12 * max(0, missing-1) * (3-obs['age'])/2
             elif typ == 'science':
                 counts=ctx['science']; wild=ctx['wild']
                 after=counts.copy(); after[e['symbol']]+=e['amount']
@@ -136,6 +153,12 @@ class StrategicBot(MemoryBot):
                 old=(sum(simple[s]**2 for s in SYMBOLS)+7*min(simple[s] for s in SYMBOLS)
                      -sum(counts[s]**2 for s in SYMBOLS)-7*min(counts[s] for s in SYMBOLS))
                 value+=(actual-old)*self.weights['science']
+                # Existing science and future chain options increase the value
+                # of developing a route, discounted as the game progresses.
+                future = (3-obs['age']) * (0.3 + 0.18*sum(counts.values()))
+                if action.kind == 'build':
+                    future += 0.2 * sum(cards[c]['color']=='green' for c in card['chains_to'])
+                value += min(1.5, future) * self.weights['science']
             elif typ == 'shields':
                 current=ctx['my_shields']; n=e['amount']; points=(1,3,5)[obs['age']-1]
                 def result(ours,theirs):
@@ -198,6 +221,13 @@ class StrategicBot(MemoryBot):
             if symbols and sum(existing.values())>0:
                 old=science_score(existing); new=existing.copy();new[symbols[0]]+=1
                 value+=min(1.2,0.12*(science_score(new)-old))
+            # Denial is useful only when the card is actually removed from
+            # the hand; selling and burial deserve the same consideration.
+            if symbols:
+                counts=existing
+                after=counts.copy(); after[symbols[0]]+=1
+                threat=science_score(after)-science_score(counts)
+                value+=min(1.0,0.08*threat)
         elif card['color']=='red' and action.kind != 'build':
             value+=0.25
         return value

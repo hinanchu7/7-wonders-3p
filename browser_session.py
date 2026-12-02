@@ -6,21 +6,29 @@ from dataclasses import asdict
 from pathlib import Path
 from engine.game import Game
 from bots.strategic import StrategicBot
+from bots.strategic_v1 import StrategicBot as StrategicBotV1
 ROOT = Path(__file__).resolve().parent
 WEIGHTS_PATH = ROOT / 'experiments' / 'run_102k_strategy' / 'trained_weights.json'
 
 class Session:
-    def __init__(self, seed=None):
+    def __init__(self, seed=None, bot_version='v1'):
+        if bot_version not in ('v1', 'v2'): raise ValueError('Unknown bot version')
+        self.bot_version = bot_version
         self.game = Game(seed=seed)
-        if not WEIGHTS_PATH.is_file():
-            raise FileNotFoundError(f'Trained Bot weights not found: {WEIGHTS_PATH}')
-        self.weights = json.loads(WEIGHTS_PATH.read_text(encoding='utf-8'))
+        weights_path = WEIGHTS_PATH if bot_version == 'v1' else ROOT / 'experiments' / 'run_v2_formal' / 'trained_weights.json'
+        if not weights_path.is_file():
+            raise FileNotFoundError(f'Trained Bot weights not found: {weights_path}')
+        self.weights = json.loads(weights_path.read_text(encoding='utf-8'))
         ai_rng = random.Random(seed)
-        self.bots = {seat: StrategicBot(ai_rng.getrandbits(64), self.weights, use_memory=True)
+        bot_class = StrategicBotV1 if bot_version == 'v1' else StrategicBot
+        self.bots = {seat: bot_class(ai_rng.getrandbits(64), self.weights, use_memory=True)
                      for seat in (1, 2)}
+        for bot in self.bots.values(): bot.record_decisions = True
         self.catalogues = {seat: (copy.deepcopy(self.game.cards), copy.deepcopy(self.game.wonders))
                            for seat in self.bots}
         self.events = []
+        self.decisions = []
+        self.player_actions = []
         self.revision = 0
         self._settle()
 
@@ -35,7 +43,10 @@ class Session:
 
     def _ai_choose(self, seat):
         g = self.game
-        return self.bots[seat].choose(g.observe(seat), g.legal_actions(seat), *self.catalogues[seat])
+        bot = self.bots[seat]
+        action = bot.choose(g.observe(seat), g.legal_actions(seat), *self.catalogues[seat])
+        self.decisions.append({'seat': seat, 'observation': g.observe(seat), 'decision': copy.deepcopy(bot.last_decision)})
+        return action
 
     def _settle(self):
         g = self.game
@@ -83,6 +94,7 @@ class Session:
         if g.pending_recovery or g.phase == 'finished': raise ValueError('当前不能出牌。')
         options=g.legal_actions(0)
         if type(index) is not int or not 0 <= index < len(options): raise ValueError('请选择有效行动。')
+        self.player_actions.append({'observation': g.observe(0), 'action': asdict(options[index])})
         actions={i:self._ai_choose(i) for i in (range(3) if g.phase=='normal' else g._last_cards) if i != 0}
         actions[0]=options[index]
         self._submit(actions)
@@ -96,6 +108,7 @@ class Session:
             raise ValueError('请选择有效的弃牌。')
         old_age=g.age
         g.resolve_recovery(cid)
+        self.player_actions.append({'age': old_age, 'phase': 'recovery', 'card': cid})
         self._log({'type':'recovery','seat':0,'card':g.cards[cid]['name']})
         self._age_event(old_age)
         self._settle()
@@ -131,13 +144,19 @@ def dispatch_json(payload):
     request = json.loads(payload)
     method = request.get('method')
     if method == 'new':
-        _session = Session()
+        _session = Session(bot_version=request.get('bot_version', 'v1'))
     elif _session is None:
         raise RuntimeError('The game is not initialized')
     elif method == 'act':
         _session.act(request.get('index'), request.get('revision'))
     elif method == 'recover':
         _session.recover(request.get('card_id'), request.get('revision'))
+    elif method == 'export':
+        if _session.game.phase != 'finished': raise ValueError('The game must be finished before exporting.')
+        return json.dumps({'format_version': 1, 'bot': _session.bot_version, 'weights': _session.weights,
+                           'players': [{'seat': p.seat, 'wonder': p.wonder_id, 'side': p.side} for p in _session.game.players],
+                           'player_actions': _session.player_actions, 'ai_decisions': _session.decisions,
+                           'events': _session.events, 'results': _session.game.results()}, ensure_ascii=False)
     else:
         raise ValueError('Unknown request')
     return json.dumps(_session.snapshot(), ensure_ascii=False)
